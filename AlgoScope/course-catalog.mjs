@@ -1,6 +1,6 @@
 import {groups} from './lessons.mjs';
 
-// Sidebar-only course outline. Only the five existing groups have runnable lessons.
+// Sidebar-only course outline. Only the five existing groups have runnable lessons
 const available=id=>({...groups.find(group=>group.id===id),available:true});
 const upcoming=(id,name,lessons)=>({id,name,lessons,available:false});
 
