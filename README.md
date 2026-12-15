@@ -119,7 +119,7 @@ Supporting pages include 27 practice questions, a complexity cheatsheet, nine tr
 - `tests/algorithms.test.mjs`: original algorithm correctness checks and smoke checks for all 27 lesson diagrams.
 - `tests/hashing-greedy.test.mjs`: collision, rehash, set/map, interval, Huffman, and greedy counterexample checks.
 - `tests/extra-lessons.test.mjs`: exhaustive small-input and boundary checks for the six added algorithms, plus their lesson integration.
-- `.openai/hosting.json`: static Site deployment configuration.
+- `.openai/hosting.json`: static Site deployment configuration
 
 The browser hash identifies the lesson and its step, for example `#/merge-sort/4`. Lesson factories return independent state snapshots. The interface displays the selected snapshot; it does not rely on an animation timer. SVG transitions illustrate changes between states. Reduced-motion preferences are respected. Complexity labels describe the taught algorithms.
 
