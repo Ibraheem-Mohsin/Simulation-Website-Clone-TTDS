@@ -78,7 +78,7 @@ Run only one method at a time: both use port 4173. Serve the files over HTTP rat
 
 ## Course
 
-AlgoScope lists **79 lesson names across 14 modules**, just like *Byte Sized Algorithms*. The table follows the sidebar order.
+AlgoScope lists **79 lesson names across 14 modules**, just like in **Byte Sized Algorithms**. The table follows the course order.
 
 | Module | Count | Status | Lessons |
 | --- | --- | --- | --- |
