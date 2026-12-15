@@ -5,7 +5,7 @@
   "type": "module",
   "description": "79 interactive algorithm lessons, inspired by 'Byte-Sized Algorithms'.",
   "scripts": {
-    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory AlgoScope",
     "test": "node --test tests/*.test.mjs"
   }
 }

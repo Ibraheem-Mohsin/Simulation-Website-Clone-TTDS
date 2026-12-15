@@ -11,13 +11,13 @@ Follow the instructions for your operating system. Replace the example folder pa
 Open **Terminal** and move into the project folder:
 
 ```sh
-cd "/path/to/algoscope"
+cd "/path/to/Simulation-Website-Clone-TTDS"
 ```
 
 **Method 1 — Python:** Requires Python 3. Start the website with:
 
 ```sh
-python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
+python3 -m http.server 4173 --bind 127.0.0.1 --directory AlgoScope
 ```
 
 **Method 2 — npm:** Requires Node.js with npm and Python 3 available as `python3`. From the same project folder, run:
@@ -31,13 +31,13 @@ npm start
 Open your **terminal** and move into the project folder:
 
 ```sh
-cd "/path/to/algoscope"
+cd "/path/to/Simulation-Website-Clone-TTDS"
 ```
 
 **Method 1 — Python:** Requires Python 3. Start the website with:
 
 ```sh
-python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
+python3 -m http.server 4173 --bind 127.0.0.1 --directory AlgoScope
 ```
 
 **Method 2 — npm:** Requires Node.js with npm and Python 3 available as `python3`. From the same project folder, run:
@@ -51,13 +51,13 @@ npm start
 Open **PowerShell** or **Windows Terminal** and move into the project folder:
 
 ```powershell
-cd "C:\path\to\algoscope"
+cd "C:\path\to\Simulation-Website-Clone-TTDS"
 ```
 
 **Method 1 — Python:** Requires Python 3. If you use the Windows Python launcher, run:
 
 ```powershell
-py -m http.server 4173 --bind 127.0.0.1 --directory dist
+py -m http.server 4173 --bind 127.0.0.1 --directory AlgoScope
 ```
 
 If your installation uses the `python` command instead, replace `py` with `python` and ensure it runs Python 3.
@@ -106,16 +106,16 @@ Supporting pages include 27 practice questions, a complexity cheatsheet, nine tr
 
 ## Implementation
 
-- `dist/index.html`: application entry point.
-- `dist/style.css`: responsive interface and illustration styles.
-- `dist/lessons.mjs`: course metadata, pseudocode, questions, and complete lesson states.
-- `dist/diagrams.mjs`: shared SVG isometric blocks, arrays, buckets, text, matrices, and trees.
-- `dist/advanced-lessons.mjs`: hashing and greedy lesson states, pseudocode, questions, and algorithms.
-- `dist/extra-lessons.mjs`: Two Pointers, Prefix Sums, Maximum Subarray, Merge Intervals, Pattern Matching, and Bloom Filters, with their algorithms and questions.
-- `dist/extra-diagrams.mjs`: pointer markers, prefix rows, current/best runs, interval unions, pattern alignments, and Bloom bit vectors.
-- `dist/advanced-diagrams.mjs`: hash tables, rehashing, sets/maps, interval timelines, and Huffman forests.
-- `dist/app.mjs`: routing, rendering, controls, search, practice, and local progress.
-- `dist/course-catalog.mjs`: the complete 14-module sidebar outline and availability status.
+- `AlgoScope/index.html`: application entry point.
+- `AlgoScope/style.css`: responsive interface and illustration styles.
+- `AlgoScope/lessons.mjs`: course metadata, pseudocode, questions, and complete lesson states.
+- `AlgoScope/diagrams.mjs`: shared SVG isometric blocks, arrays, buckets, text, matrices, and trees.
+- `AlgoScope/advanced-lessons.mjs`: hashing and greedy lesson states, pseudocode, questions, and algorithms.
+- `AlgoScope/extra-lessons.mjs`: Two Pointers, Prefix Sums, Maximum Subarray, Merge Intervals, Pattern Matching, and Bloom Filters, with their algorithms and questions.
+- `AlgoScope/extra-diagrams.mjs`: pointer markers, prefix rows, current/best runs, interval unions, pattern alignments, and Bloom bit vectors.
+- `AlgoScope/advanced-diagrams.mjs`: hash tables, rehashing, sets/maps, interval timelines, and Huffman forests.
+- `AlgoScope/app.mjs`: routing, rendering, controls, search, practice, and local progress.
+- `AlgoScope/course-catalog.mjs`: the complete 14-module sidebar outline and availability status.
 - `tests/algorithms.test.mjs`: original algorithm correctness checks and smoke checks for all 27 lesson diagrams.
 - `tests/hashing-greedy.test.mjs`: collision, rehash, set/map, interval, Huffman, and greedy counterexample checks.
 - `tests/extra-lessons.test.mjs`: exhaustive small-input and boundary checks for the six added algorithms, plus their lesson integration.
