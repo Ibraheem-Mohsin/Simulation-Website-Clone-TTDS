@@ -121,8 +121,6 @@ Supporting pages include 27 practice questions, a complexity cheatsheet, nine tr
 - `tests/extra-lessons.test.mjs`: exhaustive small-input and boundary checks for the six added algorithms, plus their lesson integration.
 - `.openai/hosting.json`: static Site deployment configuration.
 
-The browser hash identifies the lesson and its step, for example `#/merge-sort/4`. Lesson factories return independent state snapshots. The interface displays the selected snapshot; it does not rely on an animation timer. SVG transitions illustrate changes between states. Reduced-motion preferences are respected. Complexity labels describe the taught algorithms, excluding the visualization’s saved snapshots.
-
-Progress and selected search/traversal settings are saved in browser local storage. The application has no database or account system. The optional Inter font loads from Google Fonts; the interface uses system fonts when it is unavailable. All lesson functionality is local after the application files load.
+The browser hash identifies the lesson and its step, for example `#/merge-sort/4`. Lesson factories return independent state snapshots. The interface displays the selected snapshot; it does not rely on an animation timer. SVG transitions illustrate changes between states. Reduced-motion preferences are respected. Complexity labels describe the taught algorithms.
 
 
